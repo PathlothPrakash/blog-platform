@@ -1,0 +1,14 @@
+name: blog_mobile
+description: Minimal Flutter app scaffold for Blog Platform
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.5
+  http: ^0.14.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
